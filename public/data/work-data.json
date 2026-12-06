@@ -1,0 +1,76 @@
+{
+  "workData": [
+    {
+      "title": "Multithreaded Task Processing Server (C++)",
+      "client": "Personal Project",
+      "slug": "multithreaded-task-server",
+      "description": "A C++ server that processes tasks concurrently using multithreading and thread-safe queues."
+    },
+    {
+      "title": "High-Performance Data Processing Tool (C++)",
+      "client": "Personal Project",
+      "slug": "data-processing-tool",
+      "description": "A tool designed for fast and efficient large-scale data processing in C++."
+    },
+    {
+      "title": "Media Conversion Tool (FFmpeg & C++)",
+      "client": "Personal Project",
+      "slug": "ffmpeg-media-tool",
+      "description": "A CLI tool that converts media formats using FFmpeg, integrated with custom C++ logic."
+    },
+    {
+      "title": "Full Stack Service Platform (Flutter + Node.js)",
+      "client": "Womco",
+      "slug": "womco-platform",
+      "description": "A complete service platform with Flutter frontend and Node.js backend for seamless operations."
+    },
+    {
+      "title": "Identity & Access Management Integration",
+      "client": "Vialogic",
+      "slug": "keycloak-integration",
+      "description": "Integration of Keycloak for secure identity and access management in enterprise applications."
+    },
+    {
+      "title": "Containerized E-commerce Platform",
+      "client": "Personal Project",
+      "slug": "containerized-ecommerce",
+      "description": "A containerized e-commerce platform with microservices architecture for scalability."
+    },
+    {
+      "title": "CRM Platform (Full Stack)",
+      "client": "Personal Project",
+      "slug": "crm-platform",
+      "description": "A full-stack CRM system for managing customers, services, and job tracking with a modern web interface and backend API."
+    },
+    {
+      "title": "Discord Message Delete Bot",
+      "client": "Personal Project",
+      "slug": "message-delete-bot",
+      "description": "An automation bot that monitors and deletes specific Discord messages based on rules and filters."
+    },
+    {
+      "title": "Expense Tracker App (Flutter)",
+      "client": "Personal Project",
+      "slug": "expense-tracker",
+      "description": "A mobile app for tracking daily expenses with category-wise analytics and local data storage."
+    },
+    {
+      "title": "Quiz App (Flutter)",
+      "client": "Personal Project",
+      "slug": "quiz-app",
+      "description": "A quiz application with multiple categories, score tracking, and interactive UI built using Flutter."
+    },
+    {
+      "title": "Meals App (Flutter)",
+      "client": "Personal Project",
+      "slug": "meals-app",
+      "description": "A recipe browsing app with filters, favorites, and category-based meal browsing built in Flutter."
+    },
+    {
+      "title": "Dice Roller App (Flutter)",
+      "client": "Personal Project",
+      "slug": "dice-roller",
+      "description": "A simple Flutter application demonstrating state management and UI interaction through a dice rolling simulator."
+    }
+  ]
+}
